@@ -1,0 +1,81 @@
+To do
+[]:Tile system
+    []:Basic: texture, collision
+    []:Lighting
+    []:Layering
+        []:Job station
+        []:Floor 
+        []:Wall
+        []:Furniture
+        []:Stairs/elevator/ladder
+        []:door/window
+[]:Character creator
+    []:Face
+    []:Body
+    []:Animator
+    []:Character traits
+        []:Deforminites
+        []:Clothes
+[]:World creator
+    []:Tectonic meshing
+    []:Tempurature
+    []:Biomes
+        []:Tundra
+        []:Arctic circle
+        []:Desert
+        []:Plains
+        []:Mountains
+        []:Tropical
+    []:Water
+    []:Resources
+[]:Main Character
+[]:Civ creator
+    []:First generation
+    []:Races
+        []:Goblins
+        []:Elves
+        []:Lizard men 
+        []:Giants
+    []:Simulation
+        []:Prosperity
+        []:Year based resource managment
+        []:Hierarchy
+    []:Types
+        []:Viking
+        []:Plains
+        []:Sikhs
+        []:Egyptians
+        []:African
+[]:NPC system
+    []:Jobs
+    []:Happiness/Sadness
+    []:Player interactions
+    []:Relationships
+        []:Genetics
+    []:Age
+[]:Inventory system
+    []:Weapons
+        []:Melee
+            []:Swords
+            []:Spears
+            []:Glubs
+            []:Swinging
+        []:Ranged
+            []:Guns
+            []:Crossbows
+            []:Arrows
+[]:Magic
+    []:Combat spells
+    []:Non-combat spells
+[]:Building
+[]:Survival system
+[]:Combat system
+    []:Classic
+    []:Special
+[]:Monster factions
+    []:Randoms
+    []:factions
+        []:Rock mem
+        []:Bugs
+        []:Cuthulu followers
+        []:Robots
